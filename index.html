@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>i8 Solutions — Redefining Possibilities</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="icon" href="images/logo.jpg" type="image/jpeg">
+    <link rel="apple-touch-icon" href="images/logo.jpg">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/logo.jpg">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/logo.jpg">
+</head>
+
+<body>
+    <canvas id="interactive-background"></canvas>
+
+    <header id="main-header">
+        <div class="left">
+            <a href="#home" class="logo-link">
+                <img src="images/logo.jpg" alt="i8 logo" class="logo" />
+                <div class="brand">
+                    <h1>i8 Solutions</h1>
+                </div>
+            </a>
+        </div>
+
+        <nav class="desktop-nav">
+            <a href="#home" class="nav-item">Home</a>
+            <a href="#about" class="nav-item">About</a>
+            <a href="#expertise" class="nav-item">Expertise</a>
+            <a href="#founders" class="nav-item">Team</a>
+            <a href="#contact" class="nav-item">Contact</a>
+        </nav>
+
+        <button id="menu-toggle" class="menu-toggle" aria-controls="mobile-sidebar" aria-expanded="false">
+            <i data-lucide="menu"></i>
+        </button>
+        <div id="scroll-progress-bar"></div>
+    </header>
+
+    <aside id="mobile-sidebar" class="sidebar">
+        <button id="sidebar-close" class="close-btn" aria-label="Close menu">
+            <i data-lucide="x"></i>
+        </button>
+        <nav>
+            <a href="#home" class="navlink">Home</a>
+            <a href="#about" class="navlink">About</a>
+            <a href="#expertise" class="navlink">Expertise</a>
+            <a href="#founders" class="navlink">Team</a>
+            <a href="#contact" class="navlink">Contact</a>
+        </nav>
+    </aside>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-inner">
+                <h2 class="subtitle">We craft <span id="typewriter"></span></h2>
+                <p class="lead">JavaScript-forward digital products — lightweight, secure, and user-centric.</p>
+                <div class="hero-actions">
+                    <a class="btn primary" href="#about">Learn More</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="content-section">
+            <div class="card grid">
+                <div>
+                    <h2 class="section-title">About i8 Solutions</h2>
+                    <p>i8 Solutions is dedicated to forging efficient, production-ready web experiences. Our focus lies
+                        in leveraging modern front-end technologies to deliver interfaces and prototypes that prioritize
+                        clarity, speed, and long-term maintainability for our clients.</p>
+                </div>
+                <div class="stats">
+                    <div class="stat">
+                        <h3>2020</h3>
+                        <p>Established</p>
+                    </div>
+                    <div class="stat">
+                        <h3>Focused</h3>
+                        <p>Web & UX</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="expertise" class="content-section expertise">
+            <h2 class="section-title">Our Expertise</h2>
+            <div class="expertise-grid">
+                <div class="expertise-item card">
+                    <i data-lucide="layout-dashboard"></i>
+                    <h3>UI/UX Design</h3>
+                    <p>Crafting intuitive and engaging user interfaces with a focus on seamless user experiences.</p>
+                </div>
+                <div class="expertise-item card">
+                    <i data-lucide="code"></i>
+                    <h3>Frontend Development</h3>
+                    <p>Building robust and performant web applications using the latest JavaScript frameworks.</p>
+                </div>
+                <div class="expertise-item card">
+                    <i data-lucide="monitor"></i>
+                    <h3>Responsive Web Design</h3>
+                    <p>Ensuring your digital products look and perform flawlessly on any device and screen size.</p>
+                </div>
+                <div class="expertise-item card">
+                    <i data-lucide="zap"></i>
+                    <h3>Performance Optimization</h3>
+                    <p>Optimizing web assets and code for lightning-fast loading times and smooth interactions.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="why-choose-us" class="content-section why-choose-us">
+            <h2 class="section-title">Why Choose Us?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <i data-lucide="lightbulb"></i>
+                    <h3>Innovative Solutions</h3>
+                    <p>We bring fresh perspectives and cutting-edge technologies to every project.</p>
+                </div>
+                <div class="benefit-item">
+                    <i data-lucide="shield-check"></i>
+                    <h3>Reliable Delivery</h3>
+                    <p>Committed to delivering high-quality products on time and within budget.</p>
+                </div>
+                <div class="benefit-item">
+                    <i data-lucide="smile"></i>
+                    <h3>Client-Centric Approach</h3>
+                    <p>Your vision is our priority. We collaborate closely to ensure your success.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="founders" class="content-section founders">
+            <h2 class="section-title">Team</h2>
+            <div class="card team-description-card">
+                <p class="team-description">
+                    Our collaborative team of over 30 dedicated professionals is passionate about transforming your digital vision into reality, delivering high-quality, innovative, and user-centric solutions.
+                </p>
+            </div>
+            <div class="founder-grid">
+                <div class="flip-card" data-founder-id="vasudha" tabindex="0" role="button"
+                    aria-label="View details for Vasudha Baddeli">
+                    <div class="flip-card-inner">
+                        <div class="flip-front">
+                            <img src="images/vasudha.jpg" alt="Vasudha Baddeli" />
+                            <h3>Vasudha Baddeli</h3>
+                            <p>Founder</p> <!-- Changed from Designated Partner to Founder -->
+                        </div>
+                        <div class="flip-back">
+                            <p>Email: vasudha@i8solutions.net</p>
+                            <p>Experienced leader focused on product design and operational excellence.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card" data-founder-id="jinu" tabindex="0" role="button"
+                    aria-label="View details for Jinu M Panicker">
+                    <div class="flip-card-inner">
+                        <div class="flip-front">
+                            <img src="images/jinu.jpg" alt="Jinu M Panicker" />
+                            <h3>Jinu M Panicker</h3>
+                            <p>Co-Founder</p>
+                        </div>
+                        <div class="flip-back">
+                            <p>Email: jinu@i8solutions.net</p>
+                            <p>Technical lead with a passion for scalable front-end architectures.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="content-section contact">
+            <h2 class="section-title">Contact</h2>
+            <p class="email-contact"><i data-lucide="mail"></i> <a href="mailto:i8ian@i8solutions.net">i8ian@i8solutions.net</a></p>
+            <!-- Address removed as requested -->
+        </section>
+    </main>
+
+    <footer>
+        <small>© <span id="year"></span> i8 Solutions — All rights reserved.</small>
+        <span class="registration-number">Reg. No.: XXXXXX</span>
+    </footer>
+
+    <noscript>
+        <style>
+            .image-modal {
+                display: none !important;
+            }
+
+            .flip-front img:hover {
+                transform: scale(1.1);
+            }
+        </style>
+    </noscript>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+        });
+    </script>
+
+    <div id="founder-modal" class="image-modal">
+        <div class="modal-content">
+            <span id="close-modal-founder" class="close-btn"><i data-lucide="x-circle"></i></span>
+            <img id="modal-founder-img" src="" alt="Founder Image">
+            <div class="modal-details">
+                <h3 id="modal-founder-name"></h3>
+                <p id="modal-founder-bio"></p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
